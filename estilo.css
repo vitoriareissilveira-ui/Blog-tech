@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Times New Roman', serif;
+    background-color: #f0f8ff;
+    color: #fff;
+    line-height: 1.6;
+}
+
+.cabecalho {
+    background: linear-gradient(135deg, #001f3f, #003366, #0077b6, #90e0ef);
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.cabecalho h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.cabecalho p {
+    font-size: 18px;
+    opacity: 0.95;
+}
+
+main {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.post {
+    background: linear-gradient(135deg, #e6f2ff, #cce7ff);
+    color: #001f3f;
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,51,102,0.15);
+}
+
+.post h2 {
+    color: #003366;
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.autor {
+    color: #0077b6;
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+.post p {
+    margin-bottom: 20px;
+    font-size: 17px;
+}
+
+.post img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.botoes {
+    display: flex;
+    gap: 15px;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-like {
+    background-color: #0077b6;
+    color: white;
+}
+
+.btn-like:hover {
+    background-color: #005f8f;
+}
+
+.btn-likes {
+    background-color: #90e0ef;
+    color: #003366;
+}
+
+.btn-likes:hover {
+    background-color: #60d0e0;
+  }
+      
